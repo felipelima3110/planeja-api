@@ -1,0 +1,14 @@
+io\github\olf\planeja_api\dominio\cartao\model\CartaoController.class
+io\github\olf\planeja_api\dominio\cartao\model\CartaoValidator.class
+io\github\olf\planeja_api\PlanejaApiApplication.class
+io\github\olf\planeja_api\dominio\cartao\model\CartaoEntity.class
+io\github\olf\planeja_api\dominio\cartao\model\CartaoService.class
+io\github\olf\planeja_api\common\validation\ValidationResult.class
+io\github\olf\planeja_api\dominio\cartao\dto\CartaoDetalhes.class
+io\github\olf\planeja_api\dominio\cartao\dto\CartaoForm.class
+io\github\olf\planeja_api\dominio\cartao\CartaoRepository.class
+io\github\olf\planeja_api\dominio\cartao\mapper\CartaoMapperImpl.class
+io\github\olf\planeja_api\dominio\cartao\mapper\CartaoMapper.class
+io\github\olf\planeja_api\dominio\cartao\model\BandeiraCartao.class
+io\github\olf\planeja_api\common\validation\CampoInvalido.class
+io\github\olf\planeja_api\infra\Sandbox.class

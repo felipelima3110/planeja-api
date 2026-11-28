@@ -1,0 +1,13 @@
+C:\Repositorios\planeja-api\src\main\java\io\github\olf\planeja_api\common\validation\CampoInvalido.java
+C:\Repositorios\planeja-api\src\main\java\io\github\olf\planeja_api\common\validation\ValidationResult.java
+C:\Repositorios\planeja-api\src\main\java\io\github\olf\planeja_api\dominio\cartao\CartaoRepository.java
+C:\Repositorios\planeja-api\src\main\java\io\github\olf\planeja_api\dominio\cartao\dto\CartaoDetalhes.java
+C:\Repositorios\planeja-api\src\main\java\io\github\olf\planeja_api\dominio\cartao\dto\CartaoForm.java
+C:\Repositorios\planeja-api\src\main\java\io\github\olf\planeja_api\dominio\cartao\mapper\CartaoMapper.java
+C:\Repositorios\planeja-api\src\main\java\io\github\olf\planeja_api\dominio\cartao\model\BandeiraCartao.java
+C:\Repositorios\planeja-api\src\main\java\io\github\olf\planeja_api\dominio\cartao\model\CartaoController.java
+C:\Repositorios\planeja-api\src\main\java\io\github\olf\planeja_api\dominio\cartao\model\CartaoEntity.java
+C:\Repositorios\planeja-api\src\main\java\io\github\olf\planeja_api\dominio\cartao\model\CartaoService.java
+C:\Repositorios\planeja-api\src\main\java\io\github\olf\planeja_api\dominio\cartao\model\CartaoValidator.java
+C:\Repositorios\planeja-api\src\main\java\io\github\olf\planeja_api\infra\Sandbox.java
+C:\Repositorios\planeja-api\src\main\java\io\github\olf\planeja_api\PlanejaApiApplication.java
